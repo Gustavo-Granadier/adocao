@@ -11,6 +11,7 @@ export default defineConfig({
     tailwindcss(),
     tsconfigPaths(),
   ],
+  base: "./", // <- Adicionado aqui para o GitHub Pages achar seus arquivos
   resolve: {
     alias: { "@": "/src" },
   },
